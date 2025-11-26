@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Pantry Buddy - Never Waste Food Again</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section with Slideshow -->
+        <section class="hero-section">
+            <div class="hero-slideshow">
+                <div class="hero-slide active">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=1200&h=400&fit=crop" alt="Fresh groceries">
+                    <div class="hero-overlay">
+                        <h1>🥗 Smart Pantry Buddy</h1>
+                        <p class="hero-tagline">Track groceries, get reminders, reduce waste</p>
+                        <p class="hero-stat">Save up to $1,500/year by reducing food waste</p>
+                    </div>
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=1200&h=400&fit=crop" alt="Healthy food">
+                    <div class="hero-overlay">
+                        <h1>🥗 Smart Pantry Buddy</h1>
+                        <p class="hero-tagline">Never forget what's in your fridge</p>
+                        <p class="hero-stat">Get smart recipe suggestions for expiring items</p>
+                    </div>
+                </div>
+                <div class="hero-slide">
+                    <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=1200&h=400&fit=crop" alt="Organized pantry">
+                    <div class="hero-overlay">
+                        <h1>🥗 Smart Pantry Buddy</h1>
+                        <p class="hero-tagline">Organize your pantry effortlessly</p>
+                        <p class="hero-stat">Join thousands reducing food waste daily</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </section>
+
+        <main>
+            <!-- Quick Stats -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalItems">0</div>
+                    <div class="stat-label">Total Items</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="expiringCount">0</div>
+                    <div class="stat-label">Expiring Soon</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="freshCount">0</div>
+                    <div class="stat-label">Fresh Items</div>
+                </div>
+            </section>
+
+            <!-- Add Item Section -->
+            <section class="add-item-section">
+                <h2>➕ Add Grocery Item</h2>
+                <form id="addItemForm">
+                    <div class="form-group">
+                        <label for="itemName">Item Name</label>
+                        <input type="text" id="itemName" placeholder="e.g., Milk, Eggs, Tomatoes" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="expiryDate">Expiry Date</label>
+                        <input type="date" id="expiryDate" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category">
+                            <option value="dairy">🥛 Dairy</option>
+                            <option value="produce">🥬 Produce</option>
+                            <option value="meat">🥩 Meat & Fish</option>
+                            <option value="grains">🍞 Grains & Bread</option>
+                            <option value="canned">🥫 Canned Goods</option>
+                            <option value="other">📦 Other</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span>Add to Pantry</span>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Expiry Alerts -->
+            <section class="alerts-section" id="alertsSection">
+                <h2>⚠️ Expiring Soon</h2>
+                <div id="alertsList" class="alerts-list"></div>
+            </section>
+
+            <!-- Recipe Suggestions -->
+            <section class="recipes-section" id="recipesSection">
+                <h2>🍳 Recipe Suggestions</h2>
+                <button id="getRecipesBtn" class="btn-secondary">Get Recipe Ideas</button>
+                <div id="recipesList" class="recipes-list"></div>
+            </section>
+
+            <!-- Pantry Inventory -->
+            <section class="inventory-section">
+                <h2>📦 Your Pantry</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="expiring">Expiring Soon</button>
+                    <button class="filter-btn" data-filter="fresh">Fresh</button>
+                </div>
+                <div id="inventoryList" class="inventory-list"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

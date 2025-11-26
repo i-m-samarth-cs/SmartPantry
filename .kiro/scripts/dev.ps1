@@ -1,0 +1,1 @@
+Write-Host "Dev script placeholder: launch a static server or agent mocks"

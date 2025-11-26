@@ -1,0 +1,1 @@
+Write-Host "Build script placeholder: bundle UI or validate specs"

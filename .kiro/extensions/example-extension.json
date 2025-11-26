@@ -1,0 +1,13 @@
+{
+  "name": "example-extension",
+  "description": "Sample Kiro extension for Smart Grocery Pantry",
+  "version": "0.1.0",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kiro.smartPantry.sync",
+        "title": "Sync Pantry Data"
+      }
+    ]
+  }
+}

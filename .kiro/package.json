@@ -1,0 +1,23 @@
+{
+  "name": "smart-grocery-pantry-kiro",
+  "version": "0.2.0",
+  "description": "Kiro integration scaffold for Smart Grocery Pantry (core, extensions, ui, scripts, specs, config).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "powershell .\\.kiro\\scripts\\build.ps1",
+    "dev": "powershell .\\.kiro\\scripts\\dev.ps1",
+    "test": "echo No tests"
+  },
+  "kiro": {
+    "core": "core/index.js",
+    "ui": "ui/index.html",
+    "extensions": [
+      "extensions/example-extension.json"
+    ],
+    "specsDir": "specs",
+    "configDir": "config"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
